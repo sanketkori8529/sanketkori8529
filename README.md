@@ -29,8 +29,12 @@
 ---
 <h3 align="center">📊 GitHub Analytics & Streak</h3>
 <div align="center">
-  <img height="162" src="https://github-readme-stats.vercel.app/api?username=sanketkori8529&bg_color=0A192F&title_color=E63946&text_color=10B981&icon_color=10B981&ring_color=E63946&border_color=10B981&border_radius=10&hide_border=false&count_private=true&rank_icon=github&card_width=450&cache_seconds=1800" alt="Sanket's GitHub Stats" />
-  <img height="162" src="https://streak-stats.demolab.com/?user=sanketkori8529&background=0A192F&ring=E63946&fire=E63946&currStreakLabel=10B981&sideLabels=10B981&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8892B0&border=10B981&border_radius=10&hide_border=false&card_width=450&cache_seconds=1800" alt="Sanket's GitHub Streak" />
+  <a href="https://github.com/sanketkori8529">
+    <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=sanketkori8529&show_icons=true&bg_color=0A192F&title_color=E63946&text_color=10B981&icon_color=10B981&ring_color=E63946&border_color=10B981&border_radius=10&hide_border=false&count_private=true&rank_icon=github" alt="Sanket's GitHub Stats" />
+  </a>
+  <a href="https://github.com/sanketkori8529">
+    <img height="170" src="https://streak-stats.demolab.com/?user=sanketkori8529&background=0A192F&ring=E63946&fire=E63946&currStreakLabel=10B981&sideLabels=10B981&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8892B0&border=10B981&border_radius=10&hide_border=false&card_width=450" alt="Sanket's GitHub Streak" />
+  </a>
 </div>
 <br/>
 
